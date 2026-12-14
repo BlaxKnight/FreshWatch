@@ -8,5 +8,10 @@ Project Name:
 FreshWatch
 
 GitHub Repository:
-https://github.com/BlaxKnight/FreshWatch
+https://github.com/username/freshwatch
 
+MVP Link:
+https://fw.broombox.ir
+
+Presentation Video:
+https://dl.broomly.ir/vids/uni_fw.mp4
