@@ -1,0 +1,12 @@
+Student Name:
+Mohammad Amin Mirazaee (محمد امین میرزایی)
+
+Student ID:
+04121129705027
+
+Project Name:
+FreshWatch
+
+GitHub Repository:
+https://github.com/username/freshwatch
+
