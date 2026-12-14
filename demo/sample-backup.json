@@ -1,0 +1,65 @@
+{
+  "app": "FreshWatch",
+  "version": 1,
+  "exportedAt": "2026-12-14T07:21:33.059Z",
+  "items": [
+    {
+      "id": 1797232893059,
+      "name": "Milk",
+      "quantity": 1,
+      "expiry": "2026-12-15",
+      "category": "Dairy"
+    },
+    {
+      "id": 1797232893060,
+      "name": "Yogurt",
+      "quantity": 4,
+      "expiry": "2026-12-16",
+      "category": "Dairy"
+    },
+    {
+      "id": 1797232893061,
+      "name": "Chicken",
+      "quantity": 1,
+      "expiry": "2026-12-13",
+      "category": "Meat & fish"
+    },
+    {
+      "id": 1797232893062,
+      "name": "Cheese",
+      "quantity": 1,
+      "expiry": "2026-12-26",
+      "category": "Dairy"
+    },
+    {
+      "id": 1797232893063,
+      "name": "Eggs",
+      "quantity": 10,
+      "expiry": "2026-12-23",
+      "category": "Other"
+    }
+  ],
+  "history": [
+    {
+      "id": 1,
+      "name": "Bread",
+      "outcome": "used",
+      "date": "2026-12-12"
+    },
+    {
+      "id": 2,
+      "name": "Lettuce",
+      "outcome": "thrown",
+      "date": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "name": "Rice",
+      "outcome": "used",
+      "date": "2026-12-09"
+    }
+  ],
+  "settings": {
+    "warnDays": 3
+  }
+}
