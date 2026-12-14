@@ -1,6 +1,6 @@
 # FreshWatch
 
-**Student:** Your Name — **Student ID:** 00000000
+**Student:** Mohammad Amin Mirzaee — **Student ID:** 04121129705027
 **Course project 2:** from Demo to MVP (version 1.1)
 
 FreshWatch is a simple web app that tracks the expiry dates of food in your fridge, so you use it in time instead of throwing it away.
